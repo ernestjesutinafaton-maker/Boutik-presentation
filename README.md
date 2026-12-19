@@ -12,6 +12,11 @@ calculatrice et le carnet de dettes.
 
 15 jours d'essai gratuit, sans engagement.
 
+<p align="center"><img src="apercu-accueil.png" alt="L'accueil de Boutik : montant vendu aujourd'hui, gros bouton Vendre, argent sorti, marchandise reçue, clients qui doivent" width="300" /></p>
+<p align="center"><sub>L'accueil de Boutik (montants d'exemple).</sub></p>
+
+**Dernière version : [1.0.3](https://github.com/ernestjesutinafaton-maker/Boutik-presentation/releases/latest)** (19 décembre 2026) : nouvelle icône, accueil simple en 4 boutons, Journal en sections, étapes guidées, explications sur chaque bouton et rôle Associé.
+
 ---
 
 ## Le problème
@@ -22,11 +27,18 @@ quoi depuis quand, ni si la caisse du soir est juste.
 
 ## Fonctionnalités
 
+### Simple dès le premier jour
+- **Accueil en 4 gros boutons** : Vendre, Argent sorti, Marchandise reçue, Clients qui doivent.
+- **Étapes guidées** : pour encaisser, noter une dépense, recevoir de la marchandise ou un remboursement, l'application pose une question à la fois et fait tout vérifier avant d'enregistrer.
+- Une présentation à la première ouverture, un bouton d'aide « ? » sur les écrans principaux, de petites phrases sous les boutons (que l'on peut masquer).
+- Une **boutique de démonstration** (30 produits, 30 jours de ventes fictives) pour tout essayer.
+
 ### Vendre
 - **Caisse rapide** : recherche ou code-barres (caméra ou lecteur USB), paiement mixte espèces +
   Mobile Money, monnaie à rendre, remise limitée par vendeur.
 - **Factures** PDF envoyées par WhatsApp, **tickets** sur imprimante Bluetooth 58 / 80 mm, impression A4.
 - Annulation et retour d'articles, avec retour en stock dans les bons lots.
+- **Livraisons** : où porter la commande, qui la porte, et l'argent rendu à la caisse.
 
 ### Gérer le stock
 - **Plusieurs unités** par produit (kilo, sac 25 kg, sac 50 kg, carton…) : « 9 sacs + 47 kg ».
@@ -40,11 +52,12 @@ quoi depuis quand, ni si la caisse du soir est juste.
 - **Caisse du jour** : fond de caisse, dépenses, clôture du soir avec les écarts.
 - **Faire un compte** : bilan complet (ventes, bénéfice réel, dépenses, stock, dettes) depuis le
   compte précédent, archivé.
-- **Tableau de bord** et **export Excel**.
+- **Journal de l'argent** (jour, semaine, mois) : ce qui est vendu, ce qui est sorti, ce qui reste ; chaque chiffre a une phrase qui dit ce qu'il compte. Le bénéfice est réservé aux personnes autorisées.
+- **Tableau de bord** et **export Excel ou PDF**.
 
 ### Pour l'équipe
-- Plusieurs rôles par personne (gérant, caissier, vendeur, magasinier, compteur), **code PIN**,
-  journal de toutes les actions sensibles.
+- Plusieurs rôles par personne (associé, gérant, caissier, vendeur, magasinier, compteur, livreur),
+  **code PIN**, journal de toutes les actions sensibles.
 
 ## Hors ligne d'abord
 
@@ -55,11 +68,12 @@ revient. Plusieurs appareils peuvent vendre en même temps, hors ligne : rien ne
 
 | Plateforme | |
 |---|---|
-| 🤖 Android | application (APK) |
-| 🪟 Windows | logiciel à installer |
-| 🐧 Linux | AppImage |
-| 🌐 Web | dans le navigateur, installable |
-| 🍎 iPhone / Mac | bientôt (en attendant : version web) |
+| 🤖 Android | application (APK), Android 8 ou plus récent. Les mises à jour s'installent par-dessus, sans rien perdre. |
+| 🌐 Web | dans le navigateur, installable sur l'écran d'accueil (c'est la solution pour l'iPhone) |
+| 🍎 iPhone | application bientôt |
+| 🪟 Ordinateur | logiciel Windows prévu plus tard (en attendant : la version web) |
+
+**Installer sur Android** : télécharge `boutik.apk` dans la [dernière version](https://github.com/ernestjesutinafaton-maker/Boutik-presentation/releases/latest), ouvre-le (autorise « Installer des applis inconnues » si Android le demande), puis connecte-toi ou crée ta boutique.
 
 ## Tarifs (Bénin)
 
